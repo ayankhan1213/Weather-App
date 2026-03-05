@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+        <div class="card">
+
+            <div class="search">
+                <input type="text" id="cityInput" placeholder="enter city name" autocomplete="off">
+                <button id="searchBtn"><i class="ri-search-line"></i></button>
+            </div>
+
+            <div class="error">
+                <h2>Invalid name!</h2>
+            </div>
+
+
+
+
+
+            <div class="weather">
+                <img src="./Images/clear.png" id="icon">
+
+                <h1 id="temp">22°C</h1>
+                <h2 id="city">New York</h2>
+
+                <div class="details">
+
+                    <div class="col">
+                        <p><img id="humImg" src="./Images/humidity.png" alt="">Humidity</p>
+                        <span id="humidity">50%</span>
+                    </div>
+
+                    <div class="col">
+                        <p><img src="./Images/wind.png" alt="">Wind Speed</p>
+                        <span id="wind">15 km/h</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+        <script src="app.js"></script>
+    </body>
+
+</html>
